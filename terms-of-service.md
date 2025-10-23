@@ -165,7 +165,7 @@ You agree to indemnify and hold harmless Marko Nonninger from any claims, damage
 
 ### Governing Law
 
-These Terms are governed by the laws of [Your Country/State], without regard to conflict of law principles.
+These Terms are governed by the laws of Switzerland, without regard to conflict of law principles.
 
 ### Informal Resolution
 
@@ -208,8 +208,7 @@ You may not assign or transfer these Terms. We may assign our rights and obligat
 
 For questions about these Terms, please contact:
 
-**Email:** [Your support email]
-**Website:** [Your website]
+**Email:** markono.code+support@gmail.com
 
 ## Acknowledgment
 
